@@ -11,12 +11,12 @@ Only the goal and the sign-in change.
 ## Your goal, as your persona
 Test the three parts that changed in this version, in this order. Spend about 10 actions on each.
 
-1. Quiet Focus (Goals tab, "Focus" button at the top).
+1. Quiet Focus (Discover tab, Mindset Tools, Goals, then the "Focus" button at the top).
    - Pick a length, choose one or two apps to keep away (Chrome, Photos or Calendar; Settings, the phone app and the home screen are never covered), and start.
    - If the app asks for Usage access or Display over other apps, grant it in Android settings
      and come back. Report anything confusing on the way.
    - While it runs, open one of the chosen apps. A calm full-screen card should cover it.
-     Try "Back to focus", then "Open Mindset".
+     Try "Leave this app", open it again, then "See my timer".
    - End the session early with the press-and-hold button. Check the summary and that the
      card no longer appears.
 2. Ask before you book (Discover tab, scroll to the counselors and tap one, or "See all";
@@ -26,8 +26,8 @@ Test the three parts that changed in this version, in this order. Spend about 10
    - Do NOT tap Send and do NOT request a booking: the counselors are real people.
    - Open the menu and check the crisis help and the report option.
 3. Harmony sounds (Library, Harmony).
-   - Download one sound, open Downloads and play it from there.
-   - Check that pause, replay and repeat work and that the cover and title show.
+   - Download one sound. When it says "Downloaded", tap it to open Downloads and play the sound from there.
+   - Check pause and replay. Repeat is a long press on Replay: say whether you would have found it.
 
 ## Out of scope
 - Never send a message to a counselor, book a session, post in Spaces, comment, or upload.
